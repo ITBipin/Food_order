@@ -1,0 +1,119 @@
+.zomato-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e23744;
+  color: #fff;
+  padding: 1rem 2.5vw;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  z-index: 1000;
+  min-height: 70px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #fff;
+  user-select: none;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.logo-icon {
+  width: 44px;
+  height: 44px;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.10));
+}
+.logo-text {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+.bakery {
+  color: #ffd700;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 0 2px;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem;
+  margin: 0 2vw;
+  width: 400px;
+  max-width: 100%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.search-bar input {
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 0.5rem 0.7rem;
+  width: 100%;
+  background: transparent;
+  color: #222;
+}
+.search-bar button {
+  background: #e23744;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.header-nav {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+  background: transparent;
+}
+.header-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: color 0.2s, border-bottom 0.2s;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.header-nav a.active, .header-nav a:hover {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700;
+}
+
+@media (max-width: 900px) {
+  .zomato-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.7rem 2vw;
+    min-height: 60px;
+  }
+  .search-bar {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+  .header-nav {
+    gap: 1rem;
+    width: 100%;
+    justify-content: flex-start;
+    background: #e23744;
+    padding: 0.5rem 0 0.5rem 0.2rem;
+    border-radius: 0 0 12px 12px;
+    margin-bottom: 0.5rem;
+  }
+}

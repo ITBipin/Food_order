@@ -1,0 +1,32 @@
+<div class="login-bg">
+  <div *ngIf="showAlert" class="custom-alert animate-pop">
+    <img src="https://img.icons8.com/color/48/ok--v1.png" alt="Success" />
+    <span>{{ alertMessage }}</span>
+  </div>
+  <div class="login-card">
+    <div class="login-header">
+      <img src="https://img.icons8.com/color/96/000000/food.png" alt="Food App" />
+      <h2>{{ isLogin ? 'Welcome Back!' : 'Create Account' }}</h2>
+      <p>{{ isLogin ? 'Login to continue ordering delicious food.' : 'Register to start your food journey.' }}</p>
+    </div>
+    <form (ngSubmit)="onSubmit()" autocomplete="off">
+      <div *ngIf="!isLogin" class="input-group">
+        <span class="icon"><img src="https://img.icons8.com/ios-filled/20/888888/user.png"/></span>
+        <input type="text" [(ngModel)]="name" name="name" required placeholder="Full Name" />
+      </div>
+      <div class="input-group">
+        <span class="icon"><img src="https://img.icons8.com/ios-filled/20/888888/new-post.png"/></span>
+        <input type="email" [(ngModel)]="email" name="email" required placeholder="Email Address" />
+      </div>
+      <div class="input-group">
+        <span class="icon"><img src="https://img.icons8.com/ios-filled/20/888888/lock-2.png"/></span>
+        <input type="password" [(ngModel)]="password" name="password" required placeholder="Password" />
+      </div>
+      <button type="submit" class="main-btn">{{ isLogin ? 'Login' : 'Register' }}</button>
+    </form>
+    <div class="toggle-link">
+      <span>{{ isLogin ? "Don't have an account?" : 'Already have an account?' }}</span>
+      <a (click)="toggleMode()">{{ isLogin ? 'Register' : 'Login' }}</a>
+    </div>
+  </div>
+</div>

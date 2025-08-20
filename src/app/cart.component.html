@@ -1,0 +1,13 @@
+<div class="cart-container">
+  <h2>Your Cart</h2>
+  <div *ngIf="cart.length === 0">Cart is empty.</div>
+  <div *ngFor="let item of cart; let i = index" class="cart-item">
+    <span>{{ item.name }}</span>
+    <span>₹{{ item.price }}</span>
+    <button (click)="removeItem(i)">Remove</button>
+  </div>
+  <div *ngIf="cart.length > 0" class="cart-total">
+    <strong>Total: ₹{{ total }}</strong>
+  <a routerLink="/dashboard/payment"><button>Proceed to Payment</button></a>
+  </div>
+</div>

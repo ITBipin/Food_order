@@ -1,0 +1,27 @@
+<header class="zomato-header">
+  <div class="logo">
+    <svg class="logo-icon" width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Bakery Logo">
+      <ellipse cx="24" cy="38" rx="18" ry="6" fill="#ffe0b2"/>
+      <ellipse cx="24" cy="32" rx="16" ry="5" fill="#ffb347"/>
+      <rect x="10" y="18" width="28" height="16" rx="8" fill="#fff3e0" stroke="#ff7043" stroke-width="2"/>
+      <ellipse cx="24" cy="18" rx="14" ry="5" fill="#ff7043"/>
+      <ellipse cx="24" cy="18" rx="10" ry="3" fill="#fffde7"/>
+      <circle cx="16" cy="16" r="1.5" fill="#ffd700"/>
+      <circle cx="24" cy="15" r="1.5" fill="#ffd700"/>
+      <circle cx="32" cy="16" r="1.5" fill="#ffd700"/>
+      <rect x="22.5" y="8" width="3" height="7" rx="1.5" fill="#ffd700"/>
+      <ellipse cx="24" cy="8" rx="1.5" ry="1.5" fill="#fff59d"/>
+    </svg>
+    <span class="logo-text">Gidhaur <span class="bakery">Bakery</span> Shop</span>
+  </div>
+  <form class="search-bar" (ngSubmit)="onSearch()">
+    <input type="text" [(ngModel)]="search" name="search" placeholder="Search for restaurant, cuisine or a dish" />
+    <button type="submit"><img src="https://img.icons8.com/ios-filled/20/ffffff/search--v1.png"/></button>
+  </form>
+  <nav class="header-nav">
+    <a routerLink="/dashboard/item-list" routerLinkActive="active">Home</a>
+    <a routerLink="/dashboard/cart" routerLinkActive="active">Cart</a>
+    <a routerLink="/dashboard/orders" routerLinkActive="active">Orders</a>
+    <a routerLink="/dashboard/profile" routerLinkActive="active">Profile</a>
+  </nav>
+</header>
